@@ -17,8 +17,9 @@ For this how-to I will assume you are running FreePBX, I'm on version 15.0.17.55
 ### Set up Music On Hold (MoH), queue and extension
 - Find a weather broadcast stream
     - I found mine by inspecting the player element on [weatherusa.net/radio](https://www.weatherusa.net/radio)
-    - If a station nearby you is in the list on [weatherusa.net/radio](https://www.weatherusa.net/radio) you *may* be able to use this link: https://radio.weatherusa.net/NWR/KIG98.mp3 substituting `KIG98` with the callsign of the NOAA station near you
+    - If a station nearby you is in the list on [weatherusa.net/radio](https://www.weatherusa.net/radio) you *may* be able to use this link: http://radio.weatherusa.net/NWR/KIG98.mp3 substituting `KIG98` with the callsign of the NOAA station near you
     - NOAA doesn't release their own audio streams of broadcasts, availability of streams depends on someone setting up a listening station to record and stream the broadcast. Look around, and hopefully you can find something useful. 
+    - *If you're having issues (no audio, errors in asterisk logs) make sure you are accessing your audio stream via HTTP not HTTPS, mpg123 appears to have trouble with HTTPS*
 - Create a MoH Category
     1. From your FreePBX Admin page navigate to Settings > Music on Hold
     2. Click Add Category
