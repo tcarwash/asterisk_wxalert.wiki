@@ -86,11 +86,11 @@ The fastest way to install the control script is to `sudo pip install asterisk_w
 
 Once installed you can add an entry into the root user's crontab so the script runs regularly:
 ```
-5 * * * * /usr/bin/wxalert -z ZONE -d DEVICE
+*/5 * * * * /usr/bin/wxalert -z ZONE -d DEVICE
 ```
 *example from my PBX:*
 ```
-5 * * * * /usr/bin/wxalert -z WAZ039 -d WXAlert
+*/5 * * * * /usr/bin/wxalert -z WAZ039 -d WXAlert
 ```
 
 Your NOAA Forecast Zone can be found on [this site](https://www.weather.gov/pimar/PubZone)
