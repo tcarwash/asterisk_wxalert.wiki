@@ -92,6 +92,10 @@ Once installed you can add an entry into the root user's crontab so the script r
 5 * * * * /usr/bin/wxalert -z WAZ039 -d WXAlert
 ```
 
+Your NOAA Forecast Zone can be found on [this site](https://www.weather.gov/pimar/PubZone)
+
+It will be in the form WAZ039 (2 Letter state, The letter Z, then the 3 digits from the map of your state above)
+
 ### Phone Set-Up
 Phone set-up will differ between phones, but for the most part, pointing one of your BLF buttons at the extension created in `/etc/asterisk/extensions_custom.conf` *in my case `101`* should get you the desired behavior. The BLF LED will illuminate with the status set by the control script, and pressing the button will call the extension that immediately forwards to the MoH Queue.
 
