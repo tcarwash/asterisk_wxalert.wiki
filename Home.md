@@ -56,9 +56,9 @@ exten => UNUSED_EXTENSION,hint,Custom:DEVICE
     same => 1,Goto(from-internal,ABOVE_EXTENSION,1)
 ```
 Substitute:
-    - UNUSED_EXTENSION: Another unused extension
-    - DEVICE: Create a name for the Custom Device State
-    - ABOVE_EXTENSION: The Extension you created in the above section
+- UNUSED_EXTENSION: Another unused extension
+- DEVICE: Create a name for the Custom Device State
+- ABOVE_EXTENSION: The Extension you created in the above section
 
 *example from my PBX:*
 ```
