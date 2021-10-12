@@ -16,8 +16,9 @@ For this how-to I will assume you are running FreePBX, I'm on version 15.0.17.55
 
 ### Set up Music On Hold (MoH), queue and extension
 - Find a weather broadcast stream
-    - I found mine by inspecting the player element [here](https://www.weatherusa.net/radio)
-    - You *may* be able to use this link: https://radio.weatherusa.net/NWR/KIG98.mp3 substituting `KIG98` with the callsign of a NOAA station near you
+    - I found mine by inspecting the player element on [weatherusa.net/radio](https://www.weatherusa.net/radio)
+    - If a station nearby you is in the list on [weatherusa.net/radio](https://www.weatherusa.net/radio) you *may* be able to use this link: https://radio.weatherusa.net/NWR/KIG98.mp3 substituting `KIG98` with the callsign of the NOAA station near you
+    - NOAA doesn't release their own audio streams of broadcasts, availability of streams depends on someone setting up a listening station to record and stream the broadcast. Look around, and hopefully you can find something useful. 
 - Create a MoH Category
     1. From your FreePBX Admin page navigate to Settings > Music on Hold
     2. Click Add Category
@@ -54,7 +55,7 @@ For this how-to I will assume you are running FreePBX, I'm on version 15.0.17.55
 exten => UNUSED_EXTENSION,hint,Custom:DEVICE
     same => 1,Goto(from-internal,ABOVE_EXTENSION,1)
 ```
-Subbing:
+Substitute:
     - UNUSED_EXTENSION: Another unused extension
     - DEVICE: Create a name for the Custom Device State
     - ABOVE_EXTENSION: The Extension you created in the above section
